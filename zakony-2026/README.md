@@ -1,6 +1,6 @@
 # Belgorod Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 14 versions, from 2026-03-04 (latest in force: 2026-11-10) · <http://publication.pravo.gov.ru/documents/block/region31>
+Законы 2026 · 15 versions, from 2026-03-04 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region31>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -68,3 +68,4 @@
 | Закон № 93 | [93.md](93.md) | 1 | 2026-11-05 |
 | Закон № 94 | [94.md](94.md) | 1 | 2026-11-05 |
 | Закон № 95 | [95.md](95.md) | 1 | 2026-11-10 |
+| Закон № 96 | [96.md](96.md) | 1 | 2026-11-30 |
