@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:29:18Z",
+ "generated": "2026-12-02T06:13:14Z",
  "latest": {
   "pravo-belgorod|russia/belgorod/acts": {
    "attempt": 1,
@@ -12,31 +12,35 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1135,
-    "current": 1134,
+    "checked": 1140,
+    "current": 1135,
     "gone": 0,
-    "held": 1134,
-    "newest_in_repo": "2026-11-10",
-    "pending": 1,
-    "repo": 1134,
-    "source_in_scope": 1135
+    "held": 1135,
+    "newest_in_repo": "2026-11-30",
+    "pending": 5,
+    "repo": 1135,
+    "source_in_scope": 1140
    },
-   "check_id": "ru-pravo-belgorod-20261201T051841Z",
+   "check_id": "ru-pravo-belgorod-20261202T052044Z",
    "commits": {
     "count": 2,
-    "from": "e3522339229ee6848e5478e70791fc1e30270a64",
-    "to": "10fd1ed31242def4a626b82973439af9107428d3"
+    "from": "3eae3def61e9385f038410753b7217a6b4939dec",
+    "to": "2653d8712da078fcaac455e3ab7da72d2df7719d"
    },
    "corpus": "russia/belgorod/acts",
    "error": null,
-   "finished": "2026-12-01T05:19:30Z",
+   "finished": "2026-12-02T05:21:26Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region31: 1135 law-type documents listed (every page read); 1134 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "note": "publication.pravo.gov.ru, block region31: 1140 law-type documents listed (every page read); 1135 held here; 5 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
    "outcome": "changed",
    "published": {
     "added": [
-     "3100202611300001"
+     "3100202612010001",
+     "3100202612010003",
+     "3100202612010004",
+     "3100202612010005",
+     "3100202612010006"
     ],
     "changed": [],
     "removed": []
@@ -46,14 +50,18 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "3100202611300001"
+     "3100202612010001",
+     "3100202612010003",
+     "3100202612010004",
+     "3100202612010005",
+     "3100202612010006"
     ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1135 law-type documents in block region31; newest published 2026-11-30",
+   "snapshot": "1140 law-type documents in block region31; newest published 2026-12-01",
    "source": "pravo-belgorod",
-   "started": "2026-12-01T05:18:41Z",
+   "started": "2026-12-02T05:20:44Z",
    "unexplained": 0,
    "update": {
     "append": {
@@ -65,7 +73,7 @@
      "new_acts": []
     },
     "parts": [
-     "95-watch-20261201-001.json"
+     "95-watch-20261202-001.json"
     ]
    },
    "verify": {
@@ -75,7 +83,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 286,
+    "versions_checked": 287,
     "versions_differ": 0
    }
   }
