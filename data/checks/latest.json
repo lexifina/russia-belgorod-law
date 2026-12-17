@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T15:06:48Z",
+ "generated": "2026-12-17T15:07:31Z",
  "latest": {
   "pravo-belgorod|russia/belgorod/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-belgorod-20261216T150416Z",
+   "check_id": "ru-pravo-belgorod-20261217T150422Z",
    "commits": null,
    "corpus": "russia/belgorod/acts",
    "error": "RuntimeError: russia-belgorod-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-16T15:04:18Z",
+   "finished": "2026-12-17T15:04:23Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-belgorod",
-   "started": "2026-12-16T15:04:16Z",
+   "started": "2026-12-17T15:04:22Z",
    "unexplained": 0,
    "verify": null
   }
